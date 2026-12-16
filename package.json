@@ -1,0 +1,18 @@
+﻿{
+  "name": "zhilvyuntu-server",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.4.3",
+    "fastify": "^5.12.9",
+    "libsql": "^0.5.29",
+    "zod": "^4.6.7"
+  }
+}
